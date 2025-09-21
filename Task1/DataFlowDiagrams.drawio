@@ -1,0 +1,155 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36" version="28.2.3">
+  <diagram name="Страница — 1" id="rWJ0H1-1dQPUythbIY9O">
+    <mxGraphModel dx="3271" dy="1151" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="z4Pe84zdnIqmvwvjuBKr-1" target="z4Pe84zdnIqmvwvjuBKr-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-1" value="Пациент" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="180" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-2" value="Администратор" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="210" y="180" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-4" value="Процесс записи пациента на приём" style="text;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry y="30" width="310" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="z4Pe84zdnIqmvwvjuBKr-12" target="z4Pe84zdnIqmvwvjuBKr-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-12" value="Запись пациента к специалисту" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" vertex="1" parent="1">
+          <mxGeometry x="430" y="130" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="z4Pe84zdnIqmvwvjuBKr-13" target="z4Pe84zdnIqmvwvjuBKr-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-13" value="Регистрация пациента в системе" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" vertex="1" parent="1">
+          <mxGeometry x="430" y="190" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-14" value="Список пациентов" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" vertex="1" parent="1">
+          <mxGeometry x="760" y="190" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-15" value="Журнал регистрации пациентов" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" vertex="1" parent="1">
+          <mxGeometry x="760" y="130" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-16" value="Файлы пациентов" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" vertex="1" parent="1">
+          <mxGeometry x="760" y="270" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-18" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="z4Pe84zdnIqmvwvjuBKr-2" target="z4Pe84zdnIqmvwvjuBKr-12">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="320" y="270" as="sourcePoint" />
+            <mxPoint x="370" y="220" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="360" y="205" />
+              <mxPoint x="360" y="160" />
+              <mxPoint x="360" y="145" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="z4Pe84zdnIqmvwvjuBKr-2" target="z4Pe84zdnIqmvwvjuBKr-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="z4Pe84zdnIqmvwvjuBKr-23" target="z4Pe84zdnIqmvwvjuBKr-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-23" value="Регистрация файла с данными пациента" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" vertex="1" parent="1">
+          <mxGeometry x="434" y="270" width="250" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="z4Pe84zdnIqmvwvjuBKr-2" target="z4Pe84zdnIqmvwvjuBKr-23">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="362" y="205" />
+              <mxPoint x="362" y="285" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="z4Pe84zdnIqmvwvjuBKr-26" target="z4Pe84zdnIqmvwvjuBKr-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-26" value="Пациент" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="470" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-27" value="Процесс проведения платежа" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry y="400" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-28" value="Кассир" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="190" y="470" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-30" value="1С:Бухгалтерия" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" vertex="1" parent="1">
+          <mxGeometry x="960" y="480" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="z4Pe84zdnIqmvwvjuBKr-33" target="z4Pe84zdnIqmvwvjuBKr-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-33" value="Приянтие оплаты" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" vertex="1" parent="1">
+          <mxGeometry x="350" y="480" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="z4Pe84zdnIqmvwvjuBKr-34" target="z4Pe84zdnIqmvwvjuBKr-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-34" value="КММ" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="480" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="z4Pe84zdnIqmvwvjuBKr-35" target="z4Pe84zdnIqmvwvjuBKr-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-35" value="Обновить данные" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" vertex="1" parent="1">
+          <mxGeometry x="730" y="480" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="z4Pe84zdnIqmvwvjuBKr-28" target="z4Pe84zdnIqmvwvjuBKr-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-41" value="Процесс обработки медицинских данных и анализов" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry y="620" width="440" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="z4Pe84zdnIqmvwvjuBKr-42" target="z4Pe84zdnIqmvwvjuBKr-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-42" value="Доктор" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="690" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="z4Pe84zdnIqmvwvjuBKr-43" target="z4Pe84zdnIqmvwvjuBKr-45">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-43" value="Процесс обработки медицинских данных и анализов" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" vertex="1" parent="1">
+          <mxGeometry x="210" y="700" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="z4Pe84zdnIqmvwvjuBKr-45" target="z4Pe84zdnIqmvwvjuBKr-46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-45" value="Медицинская лаборатория" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" vertex="1" parent="1">
+          <mxGeometry x="640" y="700" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-46" value="Реестр анализов за день" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" vertex="1" parent="1">
+          <mxGeometry x="930" y="700" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-49" value="Процесс учёта товарно-материальных ценностей" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry y="868" width="420" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="z4Pe84zdnIqmvwvjuBKr-50" target="z4Pe84zdnIqmvwvjuBKr-51">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-50" value="Сотрудник склада" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="970" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="z4Pe84zdnIqmvwvjuBKr-51" target="z4Pe84zdnIqmvwvjuBKr-53">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-51" value="Учёт ТМЦ" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" vertex="1" parent="1">
+          <mxGeometry x="220" y="980" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="z4Pe84zdnIqmvwvjuBKr-53" target="z4Pe84zdnIqmvwvjuBKr-55">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-53" value="1С:Торговля и склад" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" vertex="1" parent="1">
+          <mxGeometry x="455" y="980" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z4Pe84zdnIqmvwvjuBKr-55" value="1С:Бухгалтерия" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" vertex="1" parent="1">
+          <mxGeometry x="710" y="980" width="120" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
